@@ -185,7 +185,7 @@ This is a pilot workshop, testing out a lesson that is still under development. 
 {% endif %}
 
 <div class="text-center my-3">
-  <a href="[Eveeno](https://eveeno.com/203237468)" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">Register via eveeno</a>
+  <a href="https://eveeno.com/203237468" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">Register via eveeno</a>
   <a href="{{ '/prepare/' | relative_url }}" class="btn btn-outline-primary btn-lg">Prepare for the workshop</a>
 </div>
 
